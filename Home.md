@@ -24,12 +24,6 @@ Zero Code Api is low code platform to expose mysql database as a Restful Api wih
 
 Zero code will read your mysql database tables using knex then expose your data using endpoints and create an swagger documentation page. To se cure the application and create users, clients and generate tokens we use the [oauth2-starter](https://github.com/usil/nodeboot-oauth2-starter/wiki) library. Exposing diverse endpoints like `/auth/token` to generate your access token.
 
-## Road map
-
-- Nested relationships
-- Improve swagger data types
-- Blue and green for maintenance
-
 ## Contributors
 
 <table>

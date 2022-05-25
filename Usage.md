@@ -4,14 +4,6 @@
 
 For the moment eventhos works with a mysql database using knex, you should pass your database information in the environment variables.
 
-## Security
-
-To secure endpoints and generate users, clients and their respective credentials we use the [oauth2-starter library](https://github.com/usil/nodeboot-oauth2-starter/wiki). This library will create a `credentials.txt` file with the admin credentials. Take a look at that library to know the authentication endpoints.
-
-Eventhos will create the authentication database in the same database that you passed for eventhos. In the environment variables you will also need to pass a jwt secret and a crypto secret.
-
-Use the client id, secret and access token to manage the access of a system to certain events.
-
 ## Environment variables
 
 First put the following env variables.
@@ -29,6 +21,8 @@ First put the following env variables.
 | `SWAGGER_EMAIL`      | The email to show in the swagger docs  |
 | `SWAGGER_URL`        | A page url to show in the swagger docs |
 | `SWAGGER_NAME`       | The name to show in the swagger docs   |
+| `LOG_FILE_PATH`      | Use a file for the logs                |
+| `LOG_LEVEL`          | Set the logger level                   |
 
 ## Usage For Development
 
@@ -51,7 +45,11 @@ You can look for a complete swagger documentation of every auto generated endpoi
 | DELETE | `/api/<table_name>/:id`   | Delete one row from the table given an id |
 | POST   | `/api/<table_name>/query` | Query the table data                      |
 
-_Every table primary key should be named id_
+_It is preferable that every table primary key to be named id_
+
+### Video guide
+
+:video_camera: [video](https://drive.google.com/file/d/1e042nj9VJcx-0yAeb-AUfP665r9UQpwL/view?usp=sharing)
 
 ## The query endpoint
 
@@ -64,7 +62,7 @@ In the body you should send an object:
 | filters | An array of filters                                  | `Filter[]` |
 | fields  | An array of the columns that you want to be returned | `string[]` |
 
-## The filter object
+### The filter object
 
 | Key       | Endpoint                                                      | Type      |
 | --------- | ------------------------------------------------------------- | --------- |
@@ -74,13 +72,17 @@ In the body you should send an object:
 | negate    | Negate the operation Example: `notWhere`                      | `boolean` |
 | operator  | Use `and` or `or` logical operator                            | `string`  |
 
-## Supported operations
+### Supported operations
 
 The supported operations are: `'<' | '>' | '=' | '<=' | '>=' | '<>' | 'in' | 'between' | 'null'`.
 
-## Pagination
+### Pagination
 
 By default the pagination is enabled. To disable it send in the query `/api/<table_name>/query?pagination=false`. You can also send `itemsPerPage` and `pageIndex`.
+
+### Example
+
+You should watch this :video_camera: [video](https://drive.google.com/file/d/1Pcq17LZPCM1mhMhhYXq-D2L432alR5Ga/view?usp=sharing)
 
 ## Occulting columns
 
