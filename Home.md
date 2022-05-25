@@ -1,4 +1,4 @@
-# zero-code-api 0.0.1-pre-alpha
+# zero-code-api 0.0.3
 
 Zero Code Api is low code platform to expose mysql database as a Restful Api wih endpoints ready to use. This is an alternative to these tools `strapi, nocodb, xmysql, dreamfactory, deployd`.
 
