@@ -8,9 +8,13 @@ Gets the database tables.
 
 **Method** : `GET`
 
-**Auth required** : No
+**Auth required** : Yes
 
-**Permissions required** : none
+| header key    | header value    | description                                |
+| ------------- | --------------- | ------------------------------------------ |
+| Authorization | BEARER jwtToken | access_token generated using `/auth/token` |
+
+**Permissions required** : `api:select`
 
 ## Response
 
