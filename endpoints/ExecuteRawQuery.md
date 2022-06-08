@@ -6,7 +6,7 @@ Gets all of the table info, name, comment, schema and its columns.
 
 **Endpoint** : `/api/zero-code/raw-query`
 
-**Method** : `GET`
+**Method** : `POST`
 
 **Auth required** : Yes
 
